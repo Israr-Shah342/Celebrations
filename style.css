@@ -1,0 +1,143 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(to bottom, #0f0c29, #302b63, #24243e);
+    color: white;
+    font-family: 'Arial Rounded MT Bold', 'Arial', sans-serif;
+    min-height: 100vh;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+}
+
+.container {
+    z-index: 10;
+    padding: 2rem;
+    background: rgba(0, 0, 0, 0.7);
+    border-radius: 20px;
+    box-shadow: 0 0 30px rgba(255, 215, 0, 0.5);
+    max-width: 600px;
+    backdrop-filter: blur(10px);
+    border: 2px solid gold;
+    animation: containerPulse 3s infinite alternate;
+}
+
+@keyframes containerPulse {
+    0% {
+        box-shadow: 0 0 20px rgba(255, 215, 0, 0.5);
+    }
+
+    100% {
+        box-shadow: 0 0 40px rgba(255, 215, 0, 0.8);
+    }
+}
+
+h1 {
+    font-size: 4rem;
+    margin-bottom: 1rem;
+    color: #efe754;
+    text-shadow: 0 0 10px #FF8C00, 0 0 20px #FF4500;
+    animation: textGlow 2s infinite alternate;
+}
+
+@keyframes textGlow {
+    0% {
+        text-shadow: 0 0 10px #FF8C00, 0 0 20px #FF4500;
+    }
+
+    100% {
+        text-shadow: 0 0 15px #FF8C00, 0 0 30px #FF4500, 0 0 40px #FF0000;
+    }
+}
+
+p {
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+    color: #FFA07A;
+}
+
+.firecracker {
+    position: absolute;
+    width: 10px;
+    height: 40px;
+    background: linear-gradient(to bottom, #FFD700, #FF4500);
+    border-radius: 5px;
+    bottom: 0;
+    box-shadow: 0 0 10px #FF8C00;
+}
+
+.explosion {
+    position: absolute;
+    width: 0;
+    height: 0;
+    border-radius: 50%;
+    opacity: 0;
+}
+
+.spark {
+    position: absolute;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    opacity: 0;
+}
+
+.controls {
+    margin-top: 2rem;
+}
+
+button {
+    background: linear-gradient(to bottom, #FF8C00, #FF4500);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    font-size: 1.2rem;
+    border-radius: 50px;
+    cursor: pointer;
+    margin: 0 10px;
+    transition: all 0.3s;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+button:active {
+    transform: translateY(1px);
+}
+
+.message {
+    margin-top: 2rem;
+    font-size: 1.2rem;
+    color: #FFD700;
+    opacity: 0;
+    transition: opacity 1s;
+}
+
+.firework {
+    position: absolute;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    box-shadow: 0 0 10px currentColor;
+}
+
+.celebration-text {
+    position: absolute;
+    font-size: 2rem;
+    font-weight: bold;
+    color: #63de76;
+    text-shadow: 0 0 10px #FF8C00;
+    opacity: 0;
+    z-index: 20;
+}
